@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hitesh Kantilal Barot – Mayor Ahmedabad | Official AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css"/>
+  <link rel="stylesheet" href="hitesh_style.css"/>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-flag">🇮🇳</span>
+      <span>Bharatiya Janata Party · Ahmedabad Municipal Corporation</span>
+      <span class="topbar-sep">|</span>
+      <span>Mayor of Ahmedabad City</span>
+      <span class="topbar-right">Mayor 2024-25</span>
+    </div>
+  </div>
+
+  <!-- TRICOLOR STRIP -->
+  <div class="tricolor">
+    <div class="tc-saffron"></div>
+    <div class="tc-white"><div class="ashoka-wheel">☸</div></div>
+    <div class="tc-green"></div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+
+      <!-- LEFT: Photo + Name -->
+      <div class="hero-left">
+        <div class="photo-frame">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLVkntwI2dUsB-2qJupFf3tB790QqGCiMD5O2-0jbF1evpmqNVGzmj5LA&s=10"
+            alt="Hitesh Barot Mayor Ahmedabad"
+            class="mla-photo"
+            onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLVkntwI2dUsB-2qJupFf3tB790QqGCiMD5O2-0jbF1evpmqNVGzmj5LA&s=10';this.onerror=function(){this.style.display='none';document.getElementById('photo-fallback').style.display='flex';};"
+          />
+          <div class="photo-fallback" id="photo-fallback">HB</div>
+          <div class="photo-badge">🪷 BJP</div>
+        </div>
+        <div class="hero-text">
+          <div class="hero-gujarati">હિતેશ કાંતિલાલ બારોટ</div>
+          <div class="hero-name">Hitesh Barot</div>
+          <div class="hero-role">
+            <i class="ti ti-map-pin"></i>
+            Mayor · Ahmedabad Municipal Corporation · Ahmedabad
+          </div>
+          <div class="hero-tags">
+            <span class="tag tag-bjp">🪷 Bharatiya Janata Party</span>
+            <span class="tag tag-win">Mayor 2024-25</span>
+            <span class="tag tag-pres">Urban Development Leader</span>
+            <span class="tag tag-min">Bachelor of Commerce</span>
+          </div>
+          <div class="hero-contact">
+            <a href="https://wa.me/919824010022?text=Namaskar%20Hitesh Bhai%2C%20I%20want%20to%20book%20an%20appointment." class="hc-btn hc-wa" target="_blank">
+              <i class="ti ti-brand-whatsapp"></i> WhatsApp
+            </a>
+            <a href="https://www.www.ahmedabadcity.gov.in" target="_blank" class="hc-btn">
+              <i class="ti ti-world"></i> www.ahmedabadcity.gov.in
+            </a>
+            <a href="https://x.com/HiteshBarotBJP" target="_blank" class="hc-btn">
+              <i class="ti ti-brand-twitter"></i> @HiteshBarot_BJP
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Stats -->
+      <div class="hero-right">
+        <div class="stat-card">
+          <div class="stat-icon">🗳️</div>
+          <div class="stat-n">2024-25</div>
+          <div class="stat-l">Elected MLA</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📋</div>
+          <div class="stat-n">92%</div>
+          <div class="stat-l">Assembly Attendance</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📣</div>
+          <div class="stat-n">2.19L</div>
+          <div class="stat-l">Twitter Followers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-n">2007</div>
+          <div class="stat-l">BJYM Nat. President</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- QUICK TOPICS -->
+  <div class="topics-bar">
+    <div class="topics-inner">
+      <button class="topic" onclick="quickTopic('Book Appointment')">
+        <i class="ti ti-calendar-event"></i><span>Appointment</span>
+      </button>
+      <button class="topic" onclick="quickTopic('Report a Problem')">
+        <i class="ti ti-alert-triangle"></i><span>Report Problem</span>
+      </button>
+      <button class="topic" onclick="openDrawer('amc')">
+        <i class="ti ti-building-community"></i><span>AMC Services</span>
+      </button>
+      <button class="topic" onclick="openDrawer('about')">
+        <i class="ti ti-user-circle"></i><span>About MLA</span>
+      </button>
+      <button class="topic" onclick="openDrawer('schemes')">
+        <i class="ti ti-star"></i><span>Gov. Schemes</span>
+      </button>
+      <button class="topic" onclick="openDrawer('work')">
+        <i class="ti ti-tool"></i><span>Dev. Work</span>
+      </button>
+      <button class="topic" onclick="openDrawer('documents')">
+        <i class="ti ti-id"></i><span>ID &amp; Docs</span>
+      </button>
+      <button class="topic" onclick="openDrawer('contact')">
+        <i class="ti ti-phone"></i><span>Contact</span>
+      </button>
+      <button class="topic" onclick="openDrawer('election')">
+        <i class="ti ti-trophy"></i><span>Election</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN LAYOUT -->
+  <div class="main-layout">
+
+    <!-- CHHB SECTION -->
+    <div class="chat-section">
+      <div class="chat-wrap">
+        <div class="chat-header">
+          <div class="ch-photo-wrap">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLVkntwI2dUsB-2qJupFf3tB790QqGCiMD5O2-0jbF1evpmqNVGzmj5LA&s=10"
+              alt="HB"
+              class="ch-photo"
+              onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLVkntwI2dUsB-2qJupFf3tB790QqGCiMD5O2-0jbF1evpmqNVGzmj5LA&s=10';this.onerror=function(){this.style.display='none';document.getElementById('ch-fallback').style.display='flex';};"
+            />
+            <div class="ch-fallback" id="ch-fallback">HB</div>
+            <div class="ch-online"></div>
+          </div>
+          <div class="ch-info">
+            <div class="ch-name">Hitesh Barot · Official AI Assistant</div>
+            <div class="ch-sub">Online · Replies instantly in English &amp; Gujarati</div>
+          </div>
+          <div class="ch-badge">
+            <span>🪷 BJP Gujarat</span>
+          </div>
+        </div>
+
+        <div class="messages" id="msgs"></div>
+
+        <div class="chat-footer">
+          <div class="input-wrap">
+            <input type="text" id="inp" placeholder="અહીં લખો · Type in English or Gujarati..."/>
+            <button class="send-btn" onclick="handleSend()" aria-label="Send">
+              <i class="ti ti-send"></i>
+            </button>
+          </div>
+          <div class="footer-note">Official assistant · Powered by AI · Available 24×7</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-user"></i> Quick Profile</div>
+        <div class="side-rows">
+          <div class="side-row"><span class="sl">Party</span><span class="sv">Bharatiya Janata Party</span></div>
+          <div class="side-row"><span class="sl">Seat</span><span class="sv">Ahmedabad Municipal Corporation</span></div>
+          <div class="side-row"><span class="sl">Born</span><span class="sv">15 March 1968</span></div>
+          <div class="side-row"><span class="sl">Education</span><span class="sv">Post Graduate · Bachelor of Commerce</span></div>
+          <div class="side-row"><span class="sl">MLA since</span><span class="sv">December 2024-25</span></div>
+          <div class="side-row"><span class="sl">WhatsApp</span><span class="sv"><a href="https://wa.me/919824010022">919824010022</a></span></div>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-trophy"></i> Key Positions</div>
+        <div class="election-track">
+          <div class="et-row"><span class="et-yr">2024-25</span><span class="et-con">Mayor Ahmedabad</span><span class="et-res won">Won ✓</span></div>
+          <div class="et-row"><span class="et-yr">2015–22</span><span class="et-con">AMC Corporator</span><span class="et-res held">Held</span></div>
+          <div class="et-row"><span class="et-yr">2012–15</span><span class="et-con">BJP Ward President</span><span class="et-res held">Held</span></div>
+          <div class="et-row"><span class="et-yr">2008–12</span><span class="et-con">Urban Development Lead</span><span class="et-res held">Held</span></div>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-link"></i> Social Media</div>
+        <a href="https://x.com/HiteshBarotBJP" target="_blank" class="social-btn tw">
+          <i class="ti ti-brand-twitter"></i> @HiteshBarot_BJP · 23.8k
+        </a>
+        <a href="https://www.instagram.com/hiteshbarotbjp/?hl=en" target="_blank" class="social-btn ig">
+          <i class="ti ti-brand-instagram"></i> @hiteshbarot.amc · 17k
+        </a>
+        <a href="https://www.facebook.com/hiteshbarotbjp/" target="_blank" class="social-btn fb">
+          <i class="ti ti-brand-facebook"></i> HiteshBarotOfficial · 84k
+        </a>
+        <a href="https://wa.me/919824010022" target="_blank" class="social-btn wa">
+          <i class="ti ti-brand-whatsapp"></i> WhatsApp Office
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PAGE FOOTER -->
+  <div class="page-footer">
+    <div class="pf-inner">
+      <span>🪷 Official Digital Platform of Shri Hitesh Barot, Mayor Ahmedabad</span>
+      <span class="pf-sep">·</span>
+      <span>Bharatiya Janata Party · Gujarat</span>
+      <span class="pf-sep">·</span>
+      <span>www.ahmedabadcity.gov.in</span>
+    </div>
+  </div>
+
+  <!-- DRAWER OVERLAY & PANEL -->
+  <div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+  <div class="drawer" id="mainDrawer">
+    <div class="drawer-head" id="drawerHead">
+      <div class="drawer-icon" id="drawerIcon">📋</div>
+      <div>
+        <div class="drawer-title" id="drawerTitle">Information</div>
+        <div class="drawer-sub" id="drawerSub">Details</div>
+      </div>
+      <button class="drawer-close" onclick="closeDrawer()">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot" id="drawerFoot"></div>
+  </div>
+
+  <script src="hitesh_app.js"></script>
+</body>
+</html>
